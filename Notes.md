@@ -35,7 +35,7 @@ use `whoami /user` to see SID on windows or wmic `wmic useraccount get name,sid`
 
 if you have the user account `wmic useraccount where name="USER" get sid`
 
-You cab also use a more detailed version `wmic useraccount where name='%username%' get domain,name,sid`
+You cab also use a more detailed version `wmic useraccount where name='%username%' get domain,name,sid` [(Reference)](https://www.thewindowsclub.com/find-security-identifier-sid-of-any-user)
 
 SIDs for ADM windows accounts will always end in 500
 
