@@ -88,3 +88,9 @@ No info2 file
 $I File format
 
 ![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/ed0fb7ee-1501-44ed-aaf4-8c16f22412dc)
+
+# Forensic Analysis of Cut, Copy, Paste Operations
+* File Operations
+> * $STANDARD_INFORMATION
+> > * for NTFS file system
+* Entry Modified Timestamp
