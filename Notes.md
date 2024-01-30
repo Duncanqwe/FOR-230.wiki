@@ -94,3 +94,63 @@ $I File format
 > * $STANDARD_INFORMATION
 > > * for NTFS file system
 * Entry Modified Timestamp
+
+## Issue
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/a317143e-5807-483b-b2fb-892dd140aad4)
+
+### Copying a file
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/b4b5a10f-b03e-43b0-ad6e-a48a93fd6f32)
+
+### MFT record is created when file is created with metadata about the file
+* More information is stored in the standard information attribute ($SI) in the file
+
+Anti-forensic tools can change the creation date 
+
+# MFT Browser
+
+[Link](https://github.com/kacos2000/MFT_Browser/releases/tag/v.1.0.77.0)
+
+* Used to view all information stored in the MFT Record of a file
+
+### Moving a file
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/0b3bbedc-d921-4c90-ab5d-28f34b74c8fc)
+
+### Modifying/Saving an existing file
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/f103346d-edbd-497b-b0dc-01ed4aa7aa45)
+
+### Accessing a file
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/a3a722a5-cad7-45e1-bb52-d409bf5432fd)
+
+* When a file is opened it will only update the access date every hour
+
+### Accessed Timestamp Caveats
+* By default, accessed timestamps do not hcnage in windows 10 if a file is opened
+* It can also be enabled\disabled in the registry `NtfsDisableLastAccessUpdate`
+* The NTFS file system delays updates to the last access time for a file by up to 1 hour after the last access
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/84c8ac1a-26ab-4b50-964d-4cd35c8b349f)
+
+### Entry Modified Timestamp
+* Entry Modified changes whenever anything happens to a file
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/7c6f2090-5ccd-4a9b-a9b9-8725ad55c8be)
+
+MACE and MABC
+
+# DiskExplorer
+
+File > Drive > Evidence Drive
+
+Goto > RootD > Bluename next to wanted file
+
+10$
+
+* body has the dates
+
+![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/2edb5b5c-e7c3-4650-a363-e0fbed4c5b1f)
+
