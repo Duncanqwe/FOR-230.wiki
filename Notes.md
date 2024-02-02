@@ -154,3 +154,21 @@ Goto > RootD > Bluename next to wanted file
 
 ![image](https://github.com/Duncanqwe/FOR-230/assets/70866959/2edb5b5c-e7c3-4650-a363-e0fbed4c5b1f)
 
+# Timestamps
+## Standard formats for timestamps
+* YYYY-MM-DD hh:mm:ss
+* MM-DD-YYYY hh:mm:ss
+* "Month" DD,
+
+## Converting Times
+* Find your local time offset 
+> * if your timezone is EST (no daylight saving) then your offset is -5
+> * if your timezone is EST (no daylight saving "EDT") then your offset is -4
+* Add the offset found to the UTC time to get the local time
+
+Local Time = UTC + (Local Time Offset)
+
+* 24 Hours a Day
+* 28/30/31 day a month
+* Daylight saving is started or ended
+
